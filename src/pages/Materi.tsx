@@ -81,7 +81,7 @@ const materials: Material[] = [
     id: "10",
     title: "Menjahit Bahu (Bahan Utama dan Furing)",
     description: "Pelajari cara menjahit bagian bahu pada bahan utama dan furing untuk membentuk struktur blazer yang kokoh.",
-    videoUrl: "<https://www.youtube.com/embed/8PdAv8OfU_8",
+    videoUrl: "https://www.youtube.com/embed/8PdAv8OfU_8",
     theory: "Jahitan bahu menyatukan panel depan dan belakang blazer di bagian pundak. Pada tailoring, jahitan bahu sering kali memerlukan teknik easing (mengkerut sedikit) pada bagian belakang agar membentuk lekukan bahu yang natural. Proses pengerjaannya: satukan bahu depan dan belakang dengan bagian baik berhadapan, jahit dengan kampuh standar, kemudian press kampuh ke arah belakang atau buka tergantung desain. Lakukan hal yang sama pada furing. Jahitan bahu yang baik akan menghasilkan garis bahu yang lurus dan nyaman saat dikenakan."
   },
   {
